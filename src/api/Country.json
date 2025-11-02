@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": 125800000,
+    "interestingFact": "Japan has more than 6,800 islands, but about 97% of its land area is made up of just four main ones."
+  },
+  {
+    "id": 2,
+    "countryName": "Canada",
+    "capital": "Ottawa",
+    "population": 38930000,
+    "interestingFact": "Canada has more lakes than all other countries in the world combined."
+  },
+  {
+    "id": 3,
+    "countryName": "Brazil",
+    "capital": "Brasília",
+    "population": 216400000,
+    "interestingFact": "Brazil is home to the Amazon Rainforest, which produces 20% of the world’s oxygen."
+  },
+  {
+    "id": 4,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": 1430000000,
+    "interestingFact": "India is the birthplace of chess and the number system, including the concept of zero."
+  },
+  {
+    "id": 5,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": 26950000,
+    "interestingFact": "Australia is the only continent covered by a single country and home to more kangaroos than people."
+  },
+  {
+    "id": 6,
+    "countryName": "France",
+    "capital": "Paris",
+    "population": 68200000,
+    "interestingFact": "The Eiffel Tower was originally intended to be a temporary structure for the 1889 World’s Fair."
+  },
+  {
+    "id": 7,
+    "countryName": "Egypt",
+    "capital": "Cairo",
+    "population": 112700000,
+    "interestingFact": "Ancient Egyptians invented one of the earliest forms of writing, known as hieroglyphics."
+  },
+  {
+    "id": 8,
+    "countryName": "South Africa",
+    "capital": "Pretoria",
+    "population": 62200000,
+    "interestingFact": "South Africa has three capital cities: Pretoria (executive), Bloemfontein (judicial), and Cape Town (legislative)."
+  },
+  {
+    "id": 9,
+    "countryName": "Germany",
+    "capital": "Berlin",
+    "population": 84300000,
+    "interestingFact": "Germany is known for its Autobahn, a highway system with stretches that have no speed limit."
+  },
+  {
+    "id": 10,
+    "countryName": "Italy",
+    "capital": "Rome",
+    "population": 58800000,
+    "interestingFact": "Italy has more UNESCO World Heritage sites than any other country in the world."
+  }
+]
